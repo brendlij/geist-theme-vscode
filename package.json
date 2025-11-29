@@ -12,9 +12,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "Geist",
+        "label": "Geist Nord",
         "uiTheme": "vs-dark",
-        "path": "./themes/Geist-color-theme.json"
+        "path": "./themes/Geist-nord-color-theme.json"
       }
     ]
   }
